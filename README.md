@@ -11,7 +11,7 @@ Newer stuff that I was going to move somewhere else, at one point in my life, bu
 * [Main Course Page](https://agrogan1.github.io/newstuff/categorical/)
 * [Slides and Handouts](https://agrogan1.github.io/newstuff/categorical/slides-and-handouts.html)
 
-## Simulated Data
+## Simulated Social Service Agency Data
 
 * [Simulated Social Service Agency Data](./social-service-agency)
 
