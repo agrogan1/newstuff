@@ -2,6 +2,8 @@
 
 # New Stuff
 
+[Andrew Grogan-Kaylor](https://agrogan1.github.io/)
+
 Newer stuff that I was going to move somewhere else, at one point in my life, but that for now will probably stay here.
 
 ## Categorical Data Analysis 
